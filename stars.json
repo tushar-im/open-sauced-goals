@@ -1,21 +1,27 @@
 [
   {
+    "full_name": "aws/agent-toolkit-for-aws",
+    "stargazers_count": 3788,
+    "open_issues_count": 131,
+    "forks_count": 517
+  },
+  {
+    "full_name": "thesysdev/openui",
+    "stargazers_count": 21169,
+    "open_issues_count": 229,
+    "forks_count": 1671
+  },
+  {
     "full_name": "alsentzerlab/omitehr",
     "stargazers_count": 4,
     "open_issues_count": 0,
     "forks_count": 3
   },
   {
-    "full_name": "satyajitghana/ai",
-    "stargazers_count": 1,
-    "open_issues_count": 0,
-    "forks_count": 0
-  },
-  {
     "full_name": "facebookresearch/sam3",
-    "stargazers_count": 12456,
-    "open_issues_count": 395,
-    "forks_count": 1905
+    "stargazers_count": 12485,
+    "open_issues_count": 399,
+    "forks_count": 1904
   },
   {
     "full_name": "sht/astro-awesome-cv",
@@ -25,33 +31,33 @@
   },
   {
     "full_name": "multica-ai/andrej-karpathy-skills",
-    "stargazers_count": 238449,
+    "stargazers_count": 239346,
     "open_issues_count": 139,
-    "forks_count": 23666
+    "forks_count": 23781
   },
   {
     "full_name": "Enet4/dicom-rs",
-    "stargazers_count": 580,
+    "stargazers_count": 581,
     "open_issues_count": 70,
-    "forks_count": 130
+    "forks_count": 132
   },
   {
     "full_name": "open-slide/open-slide",
-    "stargazers_count": 10032,
+    "stargazers_count": 10326,
     "open_issues_count": 127,
-    "forks_count": 738
+    "forks_count": 745
   },
   {
     "full_name": "NandhaKishorM/laya",
-    "stargazers_count": 36172,
-    "open_issues_count": 119,
-    "forks_count": 3232
+    "stargazers_count": 36241,
+    "open_issues_count": 114,
+    "forks_count": 3238
   },
   {
     "full_name": "github/spec-kit",
-    "stargazers_count": 153764,
-    "open_issues_count": 264,
-    "forks_count": 13822
+    "stargazers_count": 154480,
+    "open_issues_count": 268,
+    "forks_count": 13872
   },
   {
     "full_name": "aerospike/aerospike-server",
@@ -67,15 +73,15 @@
   },
   {
     "full_name": "NVIDIA-NeMo/Guardrails",
-    "stargazers_count": 7635,
-    "open_issues_count": 319,
-    "forks_count": 928
+    "stargazers_count": 7661,
+    "open_issues_count": 322,
+    "forks_count": 936
   },
   {
     "full_name": "NVIDIA-NeMo/Speech",
-    "stargazers_count": 18813,
-    "open_issues_count": 439,
-    "forks_count": 3707
+    "stargazers_count": 18825,
+    "open_issues_count": 430,
+    "forks_count": 3704
   },
   {
     "full_name": "01x-in/create-01x-project",
@@ -85,45 +91,45 @@
   },
   {
     "full_name": "anthropics/life-sciences",
-    "stargazers_count": 670,
+    "stargazers_count": 677,
     "open_issues_count": 24,
-    "forks_count": 124
+    "forks_count": 125
   },
   {
     "full_name": "excalidraw/excalidraw",
-    "stargazers_count": 136892,
-    "open_issues_count": 3701,
-    "forks_count": 16479
+    "stargazers_count": 137102,
+    "open_issues_count": 3747,
+    "forks_count": 16530
   },
   {
     "full_name": "AnswerDotAI/ModernBERT",
-    "stargazers_count": 1786,
+    "stargazers_count": 1787,
     "open_issues_count": 66,
     "forks_count": 146
   },
   {
     "full_name": "paullarionov/claude-certified-architect",
-    "stargazers_count": 5553,
-    "open_issues_count": 9,
-    "forks_count": 1291
+    "stargazers_count": 5569,
+    "open_issues_count": 10,
+    "forks_count": 1298
   },
   {
     "full_name": "headroomlabs-ai/headroom",
-    "stargazers_count": 81484,
-    "open_issues_count": 391,
-    "forks_count": 6429
+    "stargazers_count": 81715,
+    "open_issues_count": 407,
+    "forks_count": 6453
   },
   {
     "full_name": "openclaw/clawpatch",
-    "stargazers_count": 823,
-    "open_issues_count": 3,
+    "stargazers_count": 822,
+    "open_issues_count": 2,
     "forks_count": 117
   },
   {
     "full_name": "rtk-ai/rtk",
-    "stargazers_count": 88763,
-    "open_issues_count": 1749,
-    "forks_count": 5727
+    "stargazers_count": 89127,
+    "open_issues_count": 1763,
+    "forks_count": 5764
   },
   {
     "full_name": "FilledVaccum/rag-evaluation-course",
@@ -141,13 +147,13 @@
     "full_name": "FilledVaccum/NCP-AAI",
     "stargazers_count": 22,
     "open_issues_count": 0,
-    "forks_count": 14
+    "forks_count": 15
   },
   {
     "full_name": "FareedKhan-dev/all-agentic-architectures",
-    "stargazers_count": 4782,
+    "stargazers_count": 4789,
     "open_issues_count": 0,
-    "forks_count": 801
+    "forks_count": 802
   },
   {
     "full_name": "graviraja/MLOps-Basics",
@@ -157,9 +163,9 @@
   },
   {
     "full_name": "addyosmani/agent-skills",
-    "stargazers_count": 122561,
-    "open_issues_count": 102,
-    "forks_count": 12749
+    "stargazers_count": 123455,
+    "open_issues_count": 107,
+    "forks_count": 12836
   },
   {
     "full_name": "MateoProjects/RAG-Agents-for-LLM-course",
@@ -171,12 +177,6 @@
     "full_name": "openai/build-hours",
     "stargazers_count": 863,
     "open_issues_count": 6,
-    "forks_count": 184
-  },
-  {
-    "full_name": "iOfficeAI/AionUi",
-    "stargazers_count": 34663,
-    "open_issues_count": 912,
-    "forks_count": 3639
+    "forks_count": 185
   }
 ]
